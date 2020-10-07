@@ -1,6 +1,6 @@
 07/10/2020 - Ajouts d'éléments
 
-Correction de liens qui partagent la même charte graphique
+Correction de couleur sur la charte graphique
 
 Pour les scripts: 
 
