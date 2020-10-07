@@ -24,3 +24,10 @@
 2. Uniformisation des jeux de couleurs sur le script `Principal` et sur la `Couleur Orange` pour les dépôts images et vidéos
 
 
+`07/01/2020` # Correction de couleur 
+----------------------------------------------------------------------------
+
+- Principal `1.02` en `1.03`
+
+1. Modification du cadre sur les Dépôts `images`
+
