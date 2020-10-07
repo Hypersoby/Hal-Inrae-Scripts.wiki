@@ -1,16 +1,26 @@
-07/10/2020 - Ajouts d'éléments
+`07/10/2020` # Correction de couleur
+----------------------------------------------------------------------------
+- Principal `1.0` en `1.01`
+- Mode Nuit `1.0` en `1.01`
+- Orange. `1.0` en `1.01`
 
-Correction de couleur sur la charte graphique
+1. Correction de `couleur` sur la charte graphique pour les Dépôts `logiciels`
 
-Pour les scripts: 
+`07/10/2020` # Correction couleur
+----------------------------------------------------------------------------
+- Mode Nuit `1.01` en `1.02`
 
-Principal 1.0 -> 1.01
-Mode Nuit 1.0 -> 1.01
-Orange. 1.0 -> 1.01
+1. Correction du texte noir sur le `Mode Nuit`  pour les Dépôts `logiciels`
 
-//Fix de dernière minute// 
 
-Correction du texte noir sur le Mode Nuit.
+`07/01/2020` # Correction de couleur 
+----------------------------------------------------------------------------
 
-Mode Nuit 1.01 -> 1.02
+- Principal `1.01` en `1.02`
+- Mode Nuit `1.02` en `1.03`
+- Orange `1.01` en `1.02`
+
+1. Correction de couleur sur le Mode Nuit pour les Dépôts `images` et `vidéos`
+2. Uniformisation des jeux de couleurs sur le script `Principal` et sur la `Couleur Orange` pour les dépôts images et vidéos
+
 
