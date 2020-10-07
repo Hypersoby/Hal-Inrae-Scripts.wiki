@@ -1,4 +1,4 @@
-02/10/2020 - Ajouts d'éléments
+07/10/2020 - Ajouts d'éléments
 
 Ajout du support pour les collections qui partagent la même charte graphique que le portail Hal-Inrae
 
