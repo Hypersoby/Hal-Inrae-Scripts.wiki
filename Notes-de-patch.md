@@ -1,6 +1,6 @@
 07/10/2020 - Ajouts d'éléments
 
-Ajout du support pour les collections qui partagent la même charte graphique que le portail Hal-Inrae
+Correction de liens qui partagent la même charte graphique
 
 Pour les scripts: 
 
