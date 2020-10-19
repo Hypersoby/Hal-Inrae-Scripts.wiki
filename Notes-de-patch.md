@@ -31,6 +31,7 @@
 
 1. Modification du cadre sur les Dépôts `images`
 
+
 `19/10/2020` # Correction visuelle
 ----------------------------------------------------------------------------
 
@@ -38,3 +39,7 @@
 
 1. Bug du chevauchement dans le menu utilisateur en haut à droite.
 2. Correction d'alignement d'un élément dans mes dépôts.
+
+- Mode Nuit `1.03` en `1.04`
+
+1. Correction de couleur sur la visualisation des éléments (Blog/Twitter/Facebook/reddit/Mendeley).
