@@ -24,10 +24,17 @@
 2. Uniformisation des jeux de couleurs sur le script `Principal` et sur la `Couleur Orange` pour les dépôts images et vidéos
 
 
-`07/01/2020` # Correction visuelle
+`07/10/2020` # Correction visuelle
 ----------------------------------------------------------------------------
 
 - Principal `1.02` en `1.03`
 
 1. Modification du cadre sur les Dépôts `images`
 
+`19/10/2020` # Correction visuelle
+----------------------------------------------------------------------------
+
+- Principal `1.03` en `1.04` puis en `1.041`
+
+1. Bug du chevauchement dans le menu utilisateur en haut à droite.
+2. Correction d'alignement d'un élément dans mes dépôts.
