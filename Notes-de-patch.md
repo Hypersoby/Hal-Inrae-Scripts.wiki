@@ -59,8 +59,8 @@
 
 1. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
 
-NOUVEAU THÈME
-
-- HALloween 1.0
+- NOUVEAU THÈME
+  ⬊
+     HALloween 1.0
 
 
