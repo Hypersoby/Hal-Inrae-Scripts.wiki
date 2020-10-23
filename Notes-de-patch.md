@@ -43,3 +43,20 @@
 - Mode Nuit `1.03` en `1.04`
 
 1. Correction de couleur sur la visualisation des éléments (Blog/Twitter/Facebook/reddit/Mendeley).
+
+
+`23/10/2020` # Correction visuelle
+----------------------------------------------------------------------------
+
+- Principal `1.041` en `1.5`
+
+1. Correction visuelle sur certains éléments lors d'un zoom ou d'un passage en mode fenêtré.
+2. Modification du bouton `Déposer` et ajout d'un espace entre lui et `Annuler` et `Vider`.
+3. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
+
+- Mode Nuit `1.03` en `1.05`
+- Couleur Orange `1.02` en `1.03`
+
+1. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
+
+
