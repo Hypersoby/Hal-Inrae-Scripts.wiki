@@ -13,7 +13,7 @@
 1. Correction du texte noir sur le `Mode Nuit`  pour les Dépôts `logiciels`
 
 
-`07/01/2020` # Correction de couleur 
+`07/10/2020` # Correction de couleur 
 ----------------------------------------------------------------------------
 
 - Principal `1.01` en `1.02`
@@ -61,4 +61,20 @@
 
 - NOUVEAU THÈME 🠢 HALloween 1.0
 
+`14/12/2020` # Correction visuelle & Nouveau Thème
+----------------------------------------------------------------------------
 
+- NOUVEAU THÈME 🠢 Joyeuses Fêtes ! 1.0
+
+- Principal `1.0.5` en `1.0.6`
+
+1. Correction visuelle sur bouton `Outils` dans mes dépôts.
+2. Correction du menu déroulant des onglets principaux.
+3. Modification de la page ORCID pour le support des thèmes de couleurs.
+
+- Mode Nuit `1.0.5` en `1.0.6`
+- Couleur Orange `1.0.3` en `1.0.4`
+- HALloween `1.0` en `1.0.1`
+
+1. Ajustement de la page ORCID sur les thèmes de couleurs.
+2. Correction d'un bandeau blanc persistant
