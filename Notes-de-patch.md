@@ -1,65 +1,16 @@
-`07/10/2020` # Correction de couleur
-----------------------------------------------------------------------------
-- Principal `1.0` en `1.01`
-- Mode Nuit `1.0` en `1.01`
-- Orange. `1.0` en `1.01`
-
-1. Correction de `couleur` sur la charte graphique pour les Dépôts `logiciels`
-
-`07/10/2020` # Correction couleur
-----------------------------------------------------------------------------
-- Mode Nuit `1.01` en `1.02`
-
-1. Correction du texte noir sur le `Mode Nuit`  pour les Dépôts `logiciels`
-
-
-`07/10/2020` # Correction de couleur 
+`26/03/2021` # Correction visuelle & Nouvelles Bannières
 ----------------------------------------------------------------------------
 
-- Principal `1.01` en `1.02`
-- Mode Nuit `1.02` en `1.03`
-- Orange `1.01` en `1.02`
+- Principal `1.0.6` en `1.0.7`
+- Mode Nuit `1.0.6` en `1.0.7`
+- Couleur Orange `1.0.4` en `1.0.5`
 
-1. Correction de couleur sur le Mode Nuit pour les Dépôts `images` et `vidéos`
-2. Uniformisation des jeux de couleurs sur le script `Principal` et sur la `Couleur Orange` pour les dépôts images et vidéos
+Nouveau : 
 
+- Chaque Thème dispose d'une nouvelle bannière sur la page d’accueil.
+- Le style du menu : "Accueil, Dépôt etc..." dispose aussi d'un nouveau style.
 
-`07/10/2020` # Correction visuelle
-----------------------------------------------------------------------------
-
-- Principal `1.02` en `1.03`
-
-1. Modification du cadre sur les Dépôts `images`
-
-
-`19/10/2020` # Correction visuelle
-----------------------------------------------------------------------------
-
-- Principal `1.03` en `1.04` puis en `1.041`
-
-1. Bug du chevauchement dans le menu utilisateur en haut à droite.
-2. Correction d'alignement d'un élément dans mes dépôts.
-
-- Mode Nuit `1.03` en `1.04`
-
-1. Correction de couleur sur la visualisation des éléments (Blog/Twitter/Facebook/reddit/Mendeley).
-
-
-`23/10/2020` # Correction visuelle
-----------------------------------------------------------------------------
-
-- Principal `1.041` en `1.5`
-
-1. Correction visuelle sur certains éléments lors d'un zoom ou d'un passage en mode fenêtré.
-2. Modification du bouton `Déposer` et ajout d'un espace entre lui et `Annuler` et `Vider`.
-3. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
-
-- Mode Nuit `1.03` en `1.05`
-- Couleur Orange `1.02` en `1.03`
-
-1. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
-
-- NOUVEAU THÈME 🠢 HALloween 1.0
+Correction et application des thèmes visuelle sur les pages : Collection, Thésaurus et CV HAL.
 
 `14/12/2020` # Correction visuelle & Nouveau Thème
 ----------------------------------------------------------------------------
@@ -79,16 +30,63 @@
 1. Ajustement de la page ORCID sur les thèmes de couleurs.
 2. Correction d'un bandeau blanc persistant
 
-`26/03/2021` # Correction visuelle & Nouvelles Bannières
+`23/10/2020` # Correction visuelle
 ----------------------------------------------------------------------------
 
-- Principal `1.0.6` en `1.0.7`
-- Mode Nuit `1.0.6` en `1.0.7`
-- Couleur Orange `1.0.4` en `1.0.5`
+- Principal `1.041` en `1.5`
 
-Nouveau : 
+1. Correction visuelle sur certains éléments lors d'un zoom ou d'un passage en mode fenêtré.
+2. Modification du bouton `Déposer` et ajout d'un espace entre lui et `Annuler` et `Vider`.
+3. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
 
-- Chaque Thème dispose d'une nouvelle bannière sur la page d’accueil.
-- Le style du menu : "Accueil, Dépôt etc..." dispose aussi d'un nouveau style.
+- Mode Nuit `1.03` en `1.05`
+- Couleur Orange `1.02` en `1.03`
 
-Correction et application des thèmes visuelle sur les pages : Collection, Thésaurus et CV HAL.
+1. Ajouts de couleurs d'un élément qui n'a jamais pas été modifier.
+
+- NOUVEAU THÈME 🠢 HALloween 1.0
+
+`19/10/2020` # Correction visuelle
+----------------------------------------------------------------------------
+
+- Principal `1.03` en `1.04` puis en `1.041`
+
+1. Bug du chevauchement dans le menu utilisateur en haut à droite.
+2. Correction d'alignement d'un élément dans mes dépôts.
+
+- Mode Nuit `1.03` en `1.04`
+
+1. Correction de couleur sur la visualisation des éléments (Blog/Twitter/Facebook/reddit/Mendeley).
+
+
+`07/10/2020` # Correction visuelle
+----------------------------------------------------------------------------
+
+- Principal `1.02` en `1.03`
+
+1. Modification du cadre sur les Dépôts `images`
+
+`07/10/2020` # Correction de couleur 
+----------------------------------------------------------------------------
+
+- Principal `1.01` en `1.02`
+- Mode Nuit `1.02` en `1.03`
+- Orange `1.01` en `1.02`
+
+1. Correction de couleur sur le Mode Nuit pour les Dépôts `images` et `vidéos`
+2. Uniformisation des jeux de couleurs sur le script `Principal` et sur la `Couleur Orange` pour les dépôts images et vidéos
+
+
+`07/10/2020` # Correction couleur
+----------------------------------------------------------------------------
+- Mode Nuit `1.01` en `1.02`
+
+1. Correction du texte noir sur le `Mode Nuit`  pour les Dépôts `logiciels`
+
+`07/10/2020` # Correction de couleur
+----------------------------------------------------------------------------
+- Principal `1.0` en `1.01`
+- Mode Nuit `1.0` en `1.01`
+- Orange. `1.0` en `1.01`
+
+1. Correction de `couleur` sur la charte graphique pour les Dépôts `logiciels`
