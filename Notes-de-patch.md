@@ -78,3 +78,17 @@
 
 1. Ajustement de la page ORCID sur les thèmes de couleurs.
 2. Correction d'un bandeau blanc persistant
+
+`26/03/2021` # Correction visuelle & Nouvelles Bannières
+----------------------------------------------------------------------------
+
+- Principal `1.0.6` en `1.0.7`
+- Mode Nuit `1.0.6` en `1.0.7`
+- Couleur Orange `1.0.4` en `1.0.5`
+
+Nouveau : 
+
+- Chaque Thème dispose d'une nouvelle bannière sur la page d’accueil.
+- Le style du menu : "Accueil, Dépôt etc..." dispose aussi d'un nouveau style.
+
+Correction et application des thèmes visuelle sur les pages : Collection, Thésaurus et CV HAL.
