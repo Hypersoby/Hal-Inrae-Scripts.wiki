@@ -1,3 +1,12 @@
+`26/03/2021` # HOTFIX
+----------------------------------------------------------------------------
+
+- Principal `1.0.7` en `1.0.7.1`
+- Mode Nuit `1.0.7` en `1.0.7.1`
+- Couleur Orange `1.0.5` en `1.0.5.1`
+
+Correction d'une bordure sur la barre de recherche
+
 `26/03/2021` # Correction visuelle & Nouvelles Bannières
 ----------------------------------------------------------------------------
 
