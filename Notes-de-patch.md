@@ -9,6 +9,7 @@ Nouveau :
 
 - Chaque Thème dispose d'une nouvelle bannière sur la page d’accueil.
 - Le style du menu : "Accueil, Dépôt etc..." dispose aussi d'un nouveau style.
+- La barre de recherche s'accorde aussi aux nouvelles bannières
 
 Correction et application des thèmes visuelle sur les pages : Collection, Thésaurus et CV HAL.
 
