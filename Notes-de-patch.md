@@ -1,3 +1,19 @@
+`29/06/2021` # Correction visuelle, modification d'éléments & nouveau Thème
+----------------------------------------------------------------------------
+
+- Principal `1.0.71` en `1.0.81`
+- Mode Nuit `1.0.71` en `1.0.81`
+- Couleur Orange `1.0.51` en `1.0.61`
+- Mode Nocturne `1.0.1`
+
+Correction de couleurs liées à l’ajout de nouvelles pages dans le menu.
+Modification de certains éléments pour alléger la compatibilité des styles.
+Ces modifications servent au support du nouveau Thème : le Mode Nocturne.
+
+Le mode Nocturne est une "version 2.0" du Mode Nuit.
+Le tout avec des nuances futuristes. (Voir l'aperçu sur la page d'accueil)
+
+
 `26/03/2021` # HOTFIX
 ----------------------------------------------------------------------------
 
